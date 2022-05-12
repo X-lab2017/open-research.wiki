@@ -8,23 +8,15 @@ Welcome to the open-research wiki!
 
 从论文库（待定）中进行选取，提前一周进行规划
 01				-	
-周数  | 日期| 分享人| 内容| 主持人| 关联 issue|
+周数  | 日期| 分享人| 内容| 主持人| issue|
 --------- | --------| --------| --------| --------| --------|
 01  | 02-21 | 王伟 | X-lab 新学期计划 | 王伟 | 达成共识 |
-02  | 表格单元 | 表格单元 | 表格单元 | 表格单元 | 表格单元 |
-03  | 表格单元 | 表格单元 | 表格单元 | 表格单元 | 表格单元 |
-04  | 表格单元 | 表格单元 | 表格单元 | 表格单元 | 表格单元 |
+02  | 02-28 | 娄泽华 | 基于大规模图数据的开源社区分类、评估与演化研究 | 陈亮 | 待补充 |
+03  | 03-07 | 王皓月 | 基于链接预测的同质开源项目推荐 | 陈亮 | 待补充 |
+04  | 03-14 | 伍泰炜 | Leaving My Fingerprints: Motivations and Challenges of Contributing to OSS for Social Good | 陈亮 | 待补充 |
 05  | 03-21 | 张欣然 | Sustainability Forecasting for Apache Incubator Projects | 陈亮 | [issue](https://github.com/X-lab2017/open-research/issues/40) |
-
-
-### 对齐
-表格可以指定对齐方式
-
-| 左对齐 | 居中  | 右对齐 |
-| :------------ |:---------------:| -----:|
-| col 3 is      | some wordy text | $1600 |
-| col 2 is      | centered        |   $12 |
-| zebra stripes | are neat        |    $1 |
+06  | 03-28 | 张翔宇 | A First Look at Good First Issues on GitHub | 陈亮 | 待补充 |
+07  | 04-11 | 宁志成 | What Makes a Great Maintainer of Open Source Projects? | 娄泽华 | 待补充 |				
 
 https://shimo.im/docs/KlkKV09NdJHejgqd
 
