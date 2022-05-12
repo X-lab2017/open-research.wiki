@@ -21,5 +21,5 @@ Welcome to the open-research wiki!
 12  | 05-16 | 翁振杰 | 待补充 | 毕枫林 | 待补充 |
 						
 
-论文分享流程：开放式论文阅读与分享流程 [[**进入论文阅读👓**](https://github.com/X-lab2017/open-research/tree/main/OpenReading "论文阅读")]
-论文库：开源研究论文列表 [[**查看论文列表📚**](https://github.com/X-lab2017/open-research/blob/main/openlist.md "论文列表")]
+* 论文分享流程：开放式论文阅读与分享流程 [[**进入论文阅读👓**](https://github.com/X-lab2017/open-research/tree/main/OpenReading "论文阅读")]
+* 论文库：开源研究论文列表 [[**查看论文列表📚**](https://github.com/X-lab2017/open-research/blob/main/openlist.md "论文列表")]
